@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Betania+Patmos+In&family=Bitcount+Grid+Single:wght@100..900&family=Felipa&family=Momo+Signature&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nata+Sans:wght@100..900&family=Playwrite+GB+J+Guides:ital@0;1&family=Poetsen+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&display=swap');
+
+body{
+  font-family:Poppins;
+  background-image:linear-gradient(to left, pink, purple);
+  color:white;
+  text-shadow:1px 1px 2px black;
+}
+
+/*Home page*/
+
+h1{
+  font-family: "Betania Patmos In", cursive;
+}
+button{
+  background-image:radial-gradient(cyan 25%, pink, violet 90%);
+  color:black;
+  text-shadow:1px 1px 2px white;
+  border-radius:9px;
+  padding:5px;
+  font-size:19px;
+  font-family:Montserrat;
+  box-shadow:2px 2px 1px black;
+  border:2px solid white;
+}
+a{
+  text-decoration:none;
+}
+button:hover{
+  background-image:linear-gradient(pink pink pink);
+  box-shadow:inset 1px 1px 1px black;
+  color:yellow;
+  animation:button;
+  text-shadow:1px 1px 2px black;
+  animation-timing-function:ease-in-out;
+  cursor:pointer;
+  animation-duration:5s;
+  animation-iteration-count: infinite;
+}
+@keyframes button {
+    0% {
+      scale:100%;
+    }
+    50%{
+      scale:110%;
+    }
+    100%{
+      scale:100%;
+    }
+}
+/*Letter page*/
+#letter-title{
+  text-decoration-line:underline;
+  text-decoration-color:black;
+  text-decoration-thickness:3px;
+}
+#pics{
+  border-radius:9px;
+  box-shadow:3px 3px 2px black, -3px -3px 2px black;
+  padding:6px;
+}
+
+table,th,td, tr{
+  box-shadow:2px 2px 2px black;
+  border:2px solid black;
+  padding:9px;
+  border-collapse:collapse;
+  border-color:pink;
+  border-radius:7px;
+}
